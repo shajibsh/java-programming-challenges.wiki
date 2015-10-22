@@ -12,6 +12,7 @@ Welcome to the Java Programming Challenges wiki!
 **Intermediate Programming:**
  1. [Making a simple employee database](https://github.com/shajibsh/java-programming-challenges/wiki/1.-Making-a-Employee-Database)
  2. [Simple LinkedList](https://github.com/shajibsh/java-programming-challenges/wiki/2.-Simple-LinkedList)
+ 3. [Stack using Linked List](https://github.com/shajibsh/java-programming-challenges/wiki/3.-Stack-using-Linked-List)
 
 **Upper Intermediate Programming:**
 
