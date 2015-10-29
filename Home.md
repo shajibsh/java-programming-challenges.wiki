@@ -8,11 +8,19 @@ Welcome to the Java Programming Challenges wiki!
  4. [Rotate Array to N Shift](https://github.com/shajibsh/java-programming-challenges/wiki/4.-Rotate-Array-to-N-Shift)
  5. [Fibonacci Series](https://github.com/shajibsh/java-programming-challenges/wiki/5.-Fibonacci-Series)
  6. [Factorial using Recursion](https://github.com/shajibsh/java-programming-challenges/wiki/6.-Factorial-using-Recursion)
+ 7. [All Prime Factors](https://github.com/shajibsh/java-programming-challenges/wiki/7.-All-Prime-Factors)
+ 8. [Ranged Sequence Array](https://github.com/shajibsh/java-programming-challenges/wiki/8.-Ranged-Sequence-Array)
+ 9. [Nearest Rounding of Array](https://github.com/shajibsh/java-programming-challenges/wiki/9.-Nearest-Rounding-of-Array)
 
 **Intermediate Programming:**
  1. [Making a simple employee database](https://github.com/shajibsh/java-programming-challenges/wiki/1.-Making-a-Employee-Database)
  2. [Simple LinkedList](https://github.com/shajibsh/java-programming-challenges/wiki/2.-Simple-LinkedList)
  3. [Stack using Linked List](https://github.com/shajibsh/java-programming-challenges/wiki/3.-Stack-using-Linked-List)
+ 4. [Stack using Array](https://github.com/shajibsh/java-programming-challenges/wiki/4.-Stack-using-Array)
+ 5. [Queue using Linked List](#)
+ 6. [Queue using Array](https://github.com/shajibsh/java-programming-challenges/wiki/6.-Queue-using-Array)
+ 7. [Basic Searching](https://github.com/shajibsh/java-programming-challenges/wiki/7.-Basic-Searching)
+ 8. [Basic Sorting](https://github.com/shajibsh/java-programming-challenges/wiki/8.-Basic-Sortings)
 
 **Upper Intermediate Programming:**
 
