@@ -3,7 +3,7 @@ Welcome to the Java Programming Challenges wiki!
 
 This is one of my hobby of making a common ground for Java Programming practice from Basic to Professional level. Each program has its own algorithm, I am just making one of its type.
 
-Its a collection of my day to practice towards my programming path to keep me well hand in problem solving using Java and its techniques
+Its a collection of my day to day practices towards my programming path to keep me well hand in problem solving using Java and its techniques
 
 **Basic Programming:**
  1. [Largest Adjacent Sum of an Array](https://github.com/shajibsh/java-programming-challenges/wiki/1.1-Largest-Adjacent-Sum)
